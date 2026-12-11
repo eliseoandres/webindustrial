@@ -1,0 +1,40 @@
+{
+  "fotos": [
+    {
+      "imagen": "img/galeria/foto-1.svg",
+      "titulo": "Engranajes de transmisión"
+    },
+    {
+      "imagen": "img/galeria/foto-2.svg",
+      "titulo": "Manómetro de proceso"
+    },
+    {
+      "imagen": "img/galeria/foto-3.svg",
+      "titulo": "Tanque de almacenamiento"
+    },
+    {
+      "imagen": "img/galeria/foto-4.svg",
+      "titulo": "Tornillería estructural"
+    },
+    {
+      "imagen": "img/galeria/foto-5.svg",
+      "titulo": "Red de cañerías"
+    },
+    {
+      "imagen": "img/galeria/foto-6.svg",
+      "titulo": "Tablero eléctrico"
+    },
+    {
+      "imagen": "img/galeria/foto-7.svg",
+      "titulo": "Impulsor de bomba"
+    },
+    {
+      "imagen": "img/galeria/foto-8.svg",
+      "titulo": "Válvula de compuerta"
+    },
+    {
+      "imagen": "img/galeria/foto-9.svg",
+      "titulo": "Estructura metálica"
+    }
+  ]
+}

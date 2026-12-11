@@ -1,0 +1,56 @@
+:root{
+  --fondo:#14171a; --panel:#1e2327; --linea:#323a40;
+  --texto:#e6e9eb; --suave:#9aa5ad; --acento:#f5b800;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--fondo);color:var(--texto);font:400 17px/1.6 "Barlow",system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:"Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.03em}
+a{color:inherit;text-decoration:none}
+
+.barra{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;
+  padding:14px 5vw;background:rgba(20,23,26,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--linea)}
+.logo{font-size:1.5rem;font-weight:700}
+.logo span{color:var(--acento)}
+nav{display:flex;gap:22px}
+nav a{color:var(--suave);font-weight:500;transition:color .2s}
+nav a:hover{color:var(--acento)}
+.franja{height:8px;background:repeating-linear-gradient(45deg,var(--acento) 0 14px,#111 14px 28px)}
+
+.hero{padding:14vh 5vw 12vh;max-width:1100px;margin:auto}
+.hero p:first-child{color:var(--acento);font-weight:500;letter-spacing:.15em;text-transform:uppercase;font-size:.9rem}
+h1{font-size:clamp(2.6rem,8vw,5.5rem);line-height:1;margin:14px 0 22px}
+.bajada{max-width:560px;color:var(--suave);font-size:1.15rem;margin-bottom:32px}
+.boton{display:inline-block;background:var(--acento);color:#111;font-weight:500;padding:14px 28px;
+  text-transform:uppercase;letter-spacing:.06em;transition:transform .2s,background .2s}
+.boton:hover{background:#ffd23d;transform:translateY(-2px)}
+
+.seccion{max-width:1100px;margin:auto;padding:70px 5vw}
+h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:28px;padding-left:16px;border-left:6px solid var(--acento)}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.tarjeta{background:var(--panel);border:1px solid var(--linea);border-top:4px solid var(--acento);padding:26px}
+.tarjeta h3{font-size:1.5rem;margin-bottom:8px}
+.tarjeta p{color:var(--suave)}
+
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.galeria a{display:block;overflow:hidden;aspect-ratio:3/2;background:var(--panel);border:1px solid var(--linea)}
+.galeria img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+.galeria a:hover img{transform:scale(1.06)}
+
+.contacto{text-align:center}
+.contacto h2{display:inline-block;text-align:left}
+.contacto p{color:var(--suave);margin-bottom:26px}
+footer p{text-align:center;color:var(--suave);padding:24px;font-size:.9rem}
+
+/* Efectos de entrada */
+.entrada{opacity:0;transform:translateY(26px);animation:subir .8s ease forwards}
+.e1{animation-delay:.1s}.e2{animation-delay:.25s}.e3{animation-delay:.4s}.e4{animation-delay:.55s}
+@keyframes subir{to{opacity:1;transform:none}}
+.aparece{transition:opacity .7s ease,transform .7s ease}
+.oculto{opacity:0;transform:translateY(28px)}
+
+@media (max-width:560px){nav{gap:14px;font-size:.95rem}.logo{font-size:1.25rem}}
+@media (prefers-reduced-motion:reduce){
+  .entrada{animation:none;opacity:1;transform:none}
+  *{scroll-behavior:auto!important}
+}
