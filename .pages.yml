@@ -1,0 +1,18 @@
+media:
+  input: img/galeria
+  output: img/galeria
+
+content:
+  - name: galeria
+    label: Galería
+    type: file
+    path: data/galeria.json
+    format: json
+    fields:
+      - name: fotos
+        label: Fotos
+        type: object
+        list: true
+        fields:
+          - { name: imagen, label: Foto, type: image }
+          - { name: titulo, label: Título, type: string }
